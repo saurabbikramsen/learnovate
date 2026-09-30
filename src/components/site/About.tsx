@@ -29,10 +29,10 @@ const features = [
 ];
 
 const stats = [
-  { n: "600+", l: "Students Placed",    icon: Globe2    },
-  { n: "10+",  l: "Destinations",       icon: MapPin    },
-  { n: "50+",  l: "Partner Universities",icon: Award    },
-  { n: "ECAN", l: "Registered Member",  icon: ShieldCheck },
+  { n: "600+", l: "Students Placed", icon: Globe2 },
+  { n: "10+", l: "Destinations", icon: MapPin },
+  { n: "50+", l: "Partner Universities", icon: Award },
+  { n: "ECAN", l: "Registered Member", icon: ShieldCheck },
 ];
 
 export function About() {

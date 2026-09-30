@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
 import { toast } from "sonner";
+import { submitCounselling } from "@/lib/counselling";
 
 function Field({ label, name, type = "text", placeholder, required }: { label: string; name: string; type?: string; placeholder?: string; required?: boolean }) {
   return (
@@ -17,9 +18,6 @@ function Field({ label, name, type = "text", placeholder, required }: { label: s
   );
 }
 
-// TODO: Replace with your Google Sheets / Apps Script web app endpoint.
-const FORM_ENDPOINT = "https://script.google.com/macros/s/REPLACE_WITH_YOUR_DEPLOYMENT_ID/exec";
-
 export function Contact() {
   const [loading, setLoading] = useState(false);
 
@@ -28,14 +26,15 @@ export function Contact() {
     setLoading(true);
     const form = e.currentTarget;
     const data = new FormData(form);
-    const payload: Record<string, string> = {};
-    data.forEach((v, k) => (payload[k] = String(v)));
+    const get = (k: string) => String(data.get(k) ?? "");
     try {
-      await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+      await submitCounselling({
+        name: get("name"),
+        phone: get("phone"),
+        email: get("email"),
+        country: get("country"),
+        service: "",
+        message: get("message"),
       });
       toast.success("Thanks! We'll reach out within 24 hours.");
       form.reset();

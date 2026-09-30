@@ -181,9 +181,8 @@ export function Hero() {
                             aria-selected={i === active}
                             onMouseEnter={() => setActive(i)}
                             onClick={() => go(h)}
-                            className={`w-full flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors ${
-                              i === active ? "bg-accent" : "hover:bg-accent/60"
-                            }`}
+                            className={`w-full flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors ${i === active ? "bg-accent" : "hover:bg-accent/60"
+                              }`}
                           >
                             <span className="font-semibold text-foreground truncate">{h.uni}</span>
                             <span className="inline-flex items-center gap-1 text-xs text-muted-foreground shrink-0">
@@ -224,9 +223,8 @@ export function Hero() {
                     type="button"
                     onClick={() => setPage(i)}
                     aria-label={`Show stories page ${i + 1}`}
-                    className={`h-2 rounded-full transition-all ${
-                      i === page ? "w-6 bg-primary" : "w-2 bg-primary/30 hover:bg-primary/50"
-                    }`}
+                    className={`h-2 rounded-full transition-all ${i === page ? "w-6 bg-primary" : "w-2 bg-primary/30 hover:bg-primary/50"
+                      }`}
                   />
                 ))}
               </div>

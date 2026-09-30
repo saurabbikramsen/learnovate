@@ -8,9 +8,9 @@ const iconMap: Record<Service["icon"], typeof FileText> = { FileText, Plane, Spr
 /* One distinct accent colour per service card */
 const cardAccents: Record<string, string> = {
   "university-placements": "from-blue-700 to-blue-500",
-  "scholarship-support":   "from-amber-600 to-amber-400",
-  "documentation-sop":     "from-violet-600 to-violet-400",
-  "visa-assistance":       "from-emerald-600 to-emerald-400",
+  "scholarship-support": "from-amber-600 to-amber-400",
+  "documentation-sop": "from-violet-600 to-violet-400",
+  "visa-assistance": "from-emerald-600 to-emerald-400",
 };
 
 export function Services() {
@@ -87,3 +87,4 @@ export function Services() {
     </section>
   );
 }
+

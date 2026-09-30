@@ -3,8 +3,7 @@ import {
   Menu, X, ChevronDown,
   Languages, Sprout, GraduationCap, CreditCard, FileText, Plane,
   Home, BookOpen, BarChart3, Laptop,
-  MessageSquare, Trophy, Star,
-  Building2, HelpCircle,
+  Star, HelpCircle,
 } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { cn } from "@/lib/utils";
@@ -22,11 +21,8 @@ const testPrepareOptions = [
 ] as const;
 
 const moreOptions = [
-  { label: "Testimonials",     desc: "Real student success stories",                icon: Star,        to: "/testimonials" as const },
-  { label: "Student Reviews",  desc: "Written feedback from Learnovate alumni",     icon: MessageSquare, to: "/testimonials" as const },
-  { label: "UK Success Stories",desc: "Students now thriving & settled in the UK", icon: Trophy,      to: "/testimonials" as const },
-  { label: "FAQ",              desc: "Common questions answered",                   icon: HelpCircle,  to: "/faq" as const          },
-  { label: "About Learnovate", desc: "Registration, location & free counselling",   icon: Building2,   to: "/faq" as const          },
+  { label: "Testimonials", desc: "Real student success stories", icon: Star,       to: "/testimonials" as const },
+  { label: "FAQ",          desc: "Common questions answered",    icon: HelpCircle, to: "/faq" as const          },
 ] as const;
 
 type OpenMenu = null | "services" | "countries" | "test-prepare" | "more";
@@ -181,34 +177,9 @@ export function Navbar() {
             {openMenu === "more" && (
               <div className={cn(panel, "right-0 left-auto translate-x-0")}>
                 <div className="w-72 bg-white border border-border rounded-xl shadow-elegant overflow-hidden">
-                  {dropdownHeader("More Pages", "Testimonials, FAQ & more")}
+                  {dropdownHeader("More Pages", "Testimonials & FAQ")}
                   <div className="p-2">
-                    {/* Testimonials section */}
-                    <div className="px-3 pt-2 pb-1">
-                      <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">Testimonials</p>
-                    </div>
-                    {moreOptions.filter((o) => o.to === "/testimonials").map((t) => {
-                      const Icon = t.icon;
-                      return (
-                        <Link key={t.label} to={t.to} onClick={() => setOpenMenu(null)}
-                          className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm text-foreground hover:bg-accent group transition-colors">
-                          <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors shrink-0">
-                            <Icon className="h-3.5 w-3.5" />
-                          </span>
-                          <div>
-                            <div className="font-semibold text-foreground group-hover:text-primary transition-colors text-sm">{t.label}</div>
-                            <div className="text-[11px] text-muted-foreground leading-tight">{t.desc}</div>
-                          </div>
-                        </Link>
-                      );
-                    })}
-                    {/* Divider */}
-                    <div className="my-1 border-t border-border" />
-                    {/* FAQ section */}
-                    <div className="px-3 pt-2 pb-1">
-                      <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">FAQ</p>
-                    </div>
-                    {moreOptions.filter((o) => o.to === "/faq").map((t) => {
+                    {moreOptions.map((t) => {
                       const Icon = t.icon;
                       return (
                         <Link key={t.label} to={t.to} onClick={() => setOpenMenu(null)}

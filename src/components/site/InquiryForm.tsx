@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { Send } from "lucide-react";
 import { toast } from "sonner";
+import { submitCounselling } from "@/lib/counselling";
 
-const FORM_ENDPOINT = "https://script.google.com/macros/s/REPLACE_WITH_YOUR_DEPLOYMENT_ID/exec";
+// Fields that map directly onto the Free Counselling payload; everything else is folded into `message`.
+const DIRECT_FIELDS = new Set(["name", "phone", "email", "destinationCountry", "service", "notes"]);
 
 type Field = {
   name: string;
@@ -35,14 +37,19 @@ export function InquiryForm({
     setLoading(true);
     const form = e.currentTarget;
     const data = new FormData(form);
-    const payload: Record<string, string> = { formType };
-    data.forEach((v, k) => (payload[k] = String(v)));
+    const get = (k: string) => String(data.get(k) ?? "").trim();
+    const details = fields
+      .filter((f) => !DIRECT_FIELDS.has(f.name) && get(f.name))
+      .map((f) => `${f.label}: ${get(f.name)}`);
+    const message = [`Form: ${title} (${formType})`, ...details, get("notes")].filter(Boolean).join("\n");
     try {
-      await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+      await submitCounselling({
+        name: get("name"),
+        phone: get("phone"),
+        email: get("email"),
+        country: get("destinationCountry"),
+        service: get("service") || title,
+        message,
       });
       toast.success("Thanks! Our team will confirm within 24 hours.");
       form.reset();
