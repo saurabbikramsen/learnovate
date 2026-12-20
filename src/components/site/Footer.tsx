@@ -77,8 +77,8 @@ export function Footer() {
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 text-mint shrink-0" />
                 <div>
-                  Mahendrapool-4, Pokhara, Nepal<br />
-                  <span className="text-xs text-white/45">(Opposite to Hulak Bhawan)</span>
+                  Chipledhunga, Parajuli Complex, 2nd Floor<br />
+                  <span className="text-xs text-white/45">Pokhara, Kaski, Nepal</span>
                 </div>
               </li>
               <li className="flex items-center gap-2">

@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Learnovate Int'l Education Consultant — Pokhara, Nepal" },
-      { name: "description", content: "ECAN-registered consultancy at Mahendrapool-4, Pokhara, offering IELTS, PTE, Duolingo prep, scholarship support and overseas university placements." },
+      { name: "description", content: "ECAN-registered consultancy at Chipledhunga, Parajuli Complex, 2nd Floor, Pokhara, Kaski, offering IELTS, PTE, Duolingo prep, scholarship support and overseas university placements." },
       { property: "og:title", content: "Learnovate — Study Abroad & Test Prep in Pokhara" },
       { property: "og:description", content: "IELTS · PTE · Duolingo · International university placements · Visa support. ECAN registered." },
       { property: "og:type", content: "website" },
@@ -31,8 +31,9 @@ export const Route = createFileRoute("/")({
           description: "ECAN-registered education and visa consultancy in Pokhara, Nepal.",
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Mahendrapool-4 (opposite Hulak Bhawan)",
+            streetAddress: "Chipledhunga, Parajuli Complex, 2nd Floor",
             addressLocality: "Pokhara",
+            addressRegion: "Kaski",
             addressCountry: "NP",
           },
           telephone: "+977-9856082953",

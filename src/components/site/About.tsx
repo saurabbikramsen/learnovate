@@ -63,8 +63,8 @@ export function About() {
             <div className="mb-8 flex items-start gap-3 p-4 rounded-xl bg-primary text-white shadow-elegant">
               <MapPin className="h-5 w-5 text-mint shrink-0 mt-0.5" />
               <div className="text-sm">
-                <div className="font-bold">Mahendrapool-4, Pokhara, Nepal</div>
-                <div className="text-white/70 text-xs mt-0.5">Opposite to Hulak Bhawan · Walk-ins welcome</div>
+                <div className="font-bold">Chipledhunga, Parajuli Complex, 2nd Floor</div>
+                <div className="text-white/70 text-xs mt-0.5">Pokhara, Kaski · Walk-ins welcome</div>
               </div>
             </div>
 

@@ -12,7 +12,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact Learnovate — Pokhara, Nepal" },
-      { name: "description", content: "Visit Learnovate Int'l Education Consultant at Mahendrapool-4, Pokhara. Phone, email, map and free counselling form for IELTS, PTE and study abroad." },
+      { name: "description", content: "Visit Learnovate Int'l Education Consultant at Chipledhunga, Parajuli Complex, 2nd Floor, Pokhara, Kaski. Phone, email, map and free counselling form for IELTS, PTE and study abroad." },
       { property: "og:title", content: "Contact Learnovate — Pokhara" },
       { property: "og:description", content: "Get in touch with Learnovate Int'l Education Consultant for free study abroad counselling." },
     ],
@@ -63,7 +63,7 @@ function ContactPage() {
   };
 
   const contacts = [
-    { icon: MapPin, label: "Office", value: "Mahendrapool-4, Pokhara, Nepal (opposite to Hulak Bhawan)" },
+    { icon: MapPin, label: "Office", value: "Chipledhunga, Parajuli Complex, 2nd Floor, Pokhara, Kaski" },
     { icon: Phone, label: "Phone", value: "061-586088  ·  +977 9856082953" },
     { icon: Mail, label: "Email", value: "info@learnovate.com.np" },
     { icon: Clock, label: "Office Hours", value: "Sun – Fri · 9:00 AM – 6:00 PM" },
@@ -159,7 +159,7 @@ function ContactPage() {
           <div className="overflow-hidden rounded-2xl border border-border shadow-card">
             <iframe
               title="Learnovate Pokhara location"
-              src="https://www.google.com/maps?q=28.224014,83.990679&z=17&output=embed"
+              src="https://www.google.com/maps?q=Parajuli+Complex,+Chipledhunga,+Pokhara&z=17&output=embed"
               width="100%"
               height="420"
               loading="lazy"

@@ -4,7 +4,7 @@ import taraMagar from "@/assets/Teams/Tara Magar(Documentation and finance Offic
 import saurabBikramSen from "@/assets/Teams/Saurab Bikram Sen(Technical Officer).jpg";
 import deepakKunwar from "@/assets/Teams/Deepak Kunwar (Finance Advisor).jpeg";
 import pradeeptiKC from "@/assets/Teams/Pradeepti KC(Marketing Officer).jpeg";
-import dipikaRoka from "@/assets/Teams/Dipika Roka (Customer Relations Executive).jpeg";
+import lalitaGurung from "@/assets/Teams/Lalita Gurung (Customer Relations Officer).jpg";
 
 export type TeamMember = {
   slug: string;
@@ -15,7 +15,7 @@ export type TeamMember = {
   photo: string;
   bio: string;
   expertise: string[];
-  education: string;
+  education?: string;
   languages: string[];
 };
 
@@ -47,7 +47,7 @@ export const team: TeamMember[] = [
     slug: "tara-magar",
     name: "Tara Magar",
     role: "Documentation & Finance Officer",
-    email: "tara.magar@learnovate.com.np",
+    email: "lernovate.tara27@gmail.com",
     photo: taraMagar,
     bio: "Tara handles the meticulous documentation and financial filing that makes or breaks a visa application — from financial affidavits and sponsorship letters to comprehensive file preparation. She ensures every student's file is complete, accurate and submission-ready well before the deadline.",
     expertise: ["Document Preparation", "Financial Affidavits", "Visa Filing", "File Management"],
@@ -88,14 +88,13 @@ export const team: TeamMember[] = [
     languages: ["English", "Nepali"],
   },
   {
-    slug: "dipika-roka",
-    name: "Dipika Roka",
-    role: "Customer Relations Executive",
-    email: "dipika@learnovate.com.np",
-    photo: dipikaRoka,
-    bio: "Dipika is the bridge between Learnovate and every student we serve. She manages initial inquiries, tracks application progress and makes sure no student is ever left waiting for answers. Her warmth and attention to detail make the process far less stressful.",
+    slug: "lalita-gurung",
+    name: "Lalita Gurung",
+    role: "Customer Relations Officer",
+    email: "lernovateintl@gmail.com",
+    photo: lalitaGurung,
+    bio: "Lalita is the bridge between Learnovate and every student we serve. She manages initial inquiries, tracks application progress and makes sure no student is ever left waiting for answers. Her warmth and attention to detail make the process far less stressful.",
     expertise: ["Student Intake", "Application Tracking", "Query Resolution", "Client Relations"],
-    education: "BBS — Management",
     languages: ["English", "Nepali"],
   },
 ];

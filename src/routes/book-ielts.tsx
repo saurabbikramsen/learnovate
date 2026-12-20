@@ -38,7 +38,7 @@ function BookIeltsPage() {
               {[
                 { icon: CalendarCheck, t: "Flexible Intakes", d: "New batches starting every 2 weeks." },
                 { icon: Clock, t: "Morning · Evening · Weekend", d: "Pick the slot that fits your schedule." },
-                { icon: MapPin, t: "Mahendrapool-4, Pokhara", d: "On-site or online — both supported." },
+                { icon: MapPin, t: "Chipledhunga, Pokhara", d: "Parajuli Complex, 2nd Floor — on-site or online." },
                 { icon: ShieldCheck, t: "ECAN Registered", d: "Trusted by 600+ Nepali students." },
               ].map((f) => (
                 <div key={f.t} className="flex items-start gap-3 p-4 rounded-2xl bg-card border border-border shadow-card">

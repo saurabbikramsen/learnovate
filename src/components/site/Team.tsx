@@ -7,7 +7,7 @@ const roleColors: Record<string, string> = {
   "Documentation & Finance Officer": "from-amber-500 to-amber-400",
   "Finance Advisor":                 "from-emerald-600 to-emerald-400",
   "Marketing Officer":               "from-rose-500 to-rose-400",
-  "Customer Relations Executive":    "from-violet-600 to-violet-400",
+  "Customer Relations Officer":      "from-violet-600 to-violet-400",
   "IT Officer":                      "from-cyan-600 to-cyan-400",
 };
 

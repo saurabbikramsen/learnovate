@@ -9,7 +9,7 @@ import { HelpCircle } from "lucide-react";
 const faqs = [
   {
     q: "Where is Learnovate located?",
-    a: "Our office is at Mahendrapool-4, Pokhara, Nepal — opposite to Hulak Bhawan. Walk in any working day (Sunday–Friday, 9 AM–6 PM) or call 061-586088 / +977 9856082953 to book a free counselling session.",
+    a: "Our office is at Chipledhunga, Parajuli Complex, 2nd Floor, Pokhara, Kaski. Walk in any working day (Sunday–Friday, 9 AM–6 PM) or call 061-586088 / +977 9856082953 to book a free counselling session.",
   },
   {
     q: "Is the initial counselling session really free?",
